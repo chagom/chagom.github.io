@@ -7,7 +7,7 @@ person_schema: true
 ---
 
 ## Under Review
-- [anonymous authors], [title omitted for anonymity], ACM/IEEE International Conference on Human-Robot Interaction Late Breaking Reports
+- [anonymous authors], [title omitted for anonymity], ACM/IEEE International Conference on Human-Robot Interaction, Late Breaking Reports
 - [anonymous authors], [title omitted for anonymity], Social Work in Mental Health
 - Sangmi Kim, Go-Eum Cha, Yooseung Kim, & Sooyeon Jeong, From Hidden Barriers to Engagement: Workshop on AI-Supported Digital Storytelling for Immigrant Mental Health,  Society for Social Work and Research (SSWR); accepted
 - Sangmi Kim, Andrew Kim, Go-Eum Cha, Yoonsook Ha, Sooyeon Jeong, & Hong-Jun Yoon, Scoping Review of Multimodal AI for Suicide Detection on Social Media: Implications for Improvement through Data Justice Lens, Society for Social Work and Research (SSWR); accepted
