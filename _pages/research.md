@@ -23,7 +23,7 @@ If you are curious about the motivation behind my journey: [here](/research_root
 - VR-based multi-agent dialogue system
 - Hardware-based robotic modality design
 - Trust repair: [IROS LBR 26'](https://arxiv.org/pdf/2610.16334)
-- AR-based learning scaffolding with AI agents
+- AR-based learning scaffolding with AI agents 
 
 <span style="color:gray">*(Each topic is intentionally kept vague)* </span>
 
