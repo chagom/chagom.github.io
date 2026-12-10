@@ -16,6 +16,8 @@ person_schema: true
 ## Published 
 A full list of peer-reviewed publications is available on [Google Scholar](https://scholar.google.com/citations?user=xnt-zV0AAAAJ).
 
+- Gayoung Kim, Go-Eum Cha, & Wonse Jo, Toward Study on the Effects of Robot's Humorous Apology on Human's Trust Recovery, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 26' Late Breaking Results
+
 - Liu, Y., **Cha, G. E.**, Xu, C., Wang, W., Leung, I., Kwan, T., ... & Jeong, S. (2026, April). Designing a Social Robot to Enhance Digital Health Literacy in Cantonese-speaking Chinese Immigrant Communities. In Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems (pp. 1-6).
 
 - Tran, H., **Cha, G. E.**, & Jeong, S. (2025, August). A Robot That Listens: Enhancing Self-Disclosure and Engagement Through Sentiment-based Backchannels and Active Listening. In 2025 34th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN) (pp. 1741-1748). IEEE.
@@ -37,8 +39,6 @@ A full list of peer-reviewed publications is available on [Google Scholar](https
 - **Cha, G. E.**, Kim, E. J., & Lee, K. H. (2017). State-of-the-Art of Domestic Emotional Robots. In Proceedings of the Korean Society of Computer Information Conference (pp. 161-162). Korean Society of Computer Information.
 
 ### Other Publications
-
-- Gayoung Kim, Go-Eum Cha, & Wonse Jo, Toward Study on the Effects of Robot's Humorous Apology on Human's Trust Recovery, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 26' Late Breaking Results
 
 - Suh, D., **Cha, G. E.** & Min, B. C. (2024), Activity-based Behavioral Cooking
 Proficiency Estimation with Graph Neural Networks and Transformer, Spring Undergraduate Research Conference, Purdue University, USA.
